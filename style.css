@@ -1,0 +1,43 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+
+body{
+  background-color: #2A5D5A;  
+}
+
+.aa{
+   background-color: #311313;
+   width: 636px;
+   color: #FFFFFF;
+   font-size: 64px;
+   font-weight: 700;
+   text-align: center;
+   margin: 22px auto 61px auto;
+   padding: 24px 30px 15px 28px;
+}
+
+.contener{
+    width: 1000px;
+    border: 10px solid #FF0606;
+    padding: 39px 52px 51px 52px;
+    margin: 0 auto;
+    background-color: #000000;
+    margin-bottom: 187px;
+}
+
+.info{
+    font-size: 24px;
+    font-weight: 700;
+    color: #000000;
+    background-color: #1FE8B7;
+    padding: 54px 40px;
+}
+.top{
+    margin-top: 30px;
+}
